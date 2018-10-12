@@ -24,6 +24,7 @@ Checks if the user is a new user and if so prompts them to begin using the app b
 ```
 check_new_user()
 ```
+
 ## Recipe
 
 Pulls in all of the users main content into an array.
