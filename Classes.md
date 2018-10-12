@@ -12,7 +12,7 @@ public function __construct(string time $ts, string $un, string $uId){
     $this->userName = $un;
     $this->userId = $uId;
   }
-
+```
 Checks if user session contains a userId and if not kicks them back to login.
 
 ```
