@@ -2,7 +2,7 @@
 
 Class containing all methods needed for user interactions with the site.
 
-#### Constructor
+## Constructor
 
 Constructor as seen below takes three variables, a timestamp,userId and a username. These are gotten for the Users session upon login.
 
@@ -24,7 +24,7 @@ Checks if the user is a new user and if so prompts them to begin using the app b
 ```
 check_new_user()
 ```
-####  Recipe
+## Recipe
 
 Pulls in all of the users main content into an array.
 ```
