@@ -1,0 +1,1 @@
+Class Containing searching algorithms for traversing different data structures.
